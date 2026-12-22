@@ -1,0 +1,44 @@
+#ifndef FONT_H
+#define FONT_H
+
+#include <stdint.h>
+
+/* Font 3x5 piksel untuk angka 0..9 (tiap byte menyimpan 3 bit LSB: bit2=kiri) */
+static const uint8_t FONT_3X5_DIGITS[10][5] = {
+    { 0x7U, 0x5U, 0x5U, 0x5U, 0x7U }, /* 0 */
+    { 0x2U, 0x6U, 0x2U, 0x2U, 0x7U }, /* 1 */
+    { 0x7U, 0x1U, 0x7U, 0x4U, 0x7U }, /* 2 */
+    { 0x7U, 0x1U, 0x7U, 0x1U, 0x7U }, /* 3 */
+    { 0x5U, 0x5U, 0x7U, 0x1U, 0x1U }, /* 4 */
+    { 0x7U, 0x4U, 0x7U, 0x1U, 0x7U }, /* 5 */
+    { 0x7U, 0x4U, 0x7U, 0x5U, 0x7U }, /* 6 */
+    { 0x7U, 0x1U, 0x1U, 0x2U, 0x2U }, /* 7 */
+    { 0x7U, 0x5U, 0x7U, 0x5U, 0x7U }, /* 8 */
+    { 0x7U, 0x5U, 0x7U, 0x1U, 0x7U }, /* 9 */
+};
+
+/* Ikon 'X' (Game Over) - bit7 = kolom paling kiri */
+static const uint8_t ICON_GAME_OVER[8] = {
+    0x81U, /* #      # */
+    0x42U, /*  #    #  */
+    0x24U, /*   #  #   */
+    0x18U, /*    ##    */
+    0x18U, /*    ##    */
+    0x24U, /*   #  #   */
+    0x42U, /*  #    #  */
+    0x81U  /* #      # */
+};
+
+/* Ikon senyum (Menang / skor penuh 64) */
+static const uint8_t ICON_WIN_SMILE[8] = {
+    0x3CU, /*   ####   */
+    0x42U, /*  #    #  */
+    0xA5U, /* # #  # # */
+    0x81U, /* #      # */
+    0xA5U, /* # #  # # */
+    0x99U, /* #  ##  # */
+    0x42U, /*  #    #  */
+    0x3CU  /*   ####   */
+};
+
+#endif /* FONT_H */
